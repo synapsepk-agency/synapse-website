@@ -22,7 +22,7 @@ export function ShareFooter() {
         />
         <div className="relative z-10 mx-auto flex max-w-7xl flex-col items-start gap-5 px-4 pb-16 pt-6 sm:px-6">
           <img src="/logo-mark.png" alt="Synapse Marketing Agency" className="h-20 w-auto" width="400" height="226" />
-          <p className="font-display text-[0.62rem] font-semibold tracking-[0.34em] text-white/50 uppercase">
+          <p className="font-display text-[0.62rem] font-semibold tracking-[0.34em] text-white/80 uppercase">
             {t("footer.tagline")}
           </p>
           <ul className="space-y-2 text-sm">
@@ -42,7 +42,7 @@ export function ShareFooter() {
               </a>
             </li>
           </ul>
-          <p className="text-xs text-white/40">{t("footer.rights")}</p>
+          <p className="text-xs text-white/70">{t("footer.rights")}</p>
         </div>
       </div>
     </footer>
@@ -88,7 +88,7 @@ export function Footer() {
 
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
           <div>
-            <p className="text-xs font-semibold tracking-[0.18em] text-white/40 uppercase">
+            <p className="text-xs font-semibold tracking-[0.18em] text-white/70 uppercase">
               {t("footer.company")}
             </p>
             <ul className="mt-4 space-y-2 text-sm">
@@ -110,7 +110,7 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="text-xs font-semibold tracking-[0.18em] text-white/40 uppercase">
+            <p className="text-xs font-semibold tracking-[0.18em] text-white/70 uppercase">
               {t("footer.services")}
             </p>
             <ul className="mt-4 space-y-2 text-sm">
@@ -128,7 +128,7 @@ export function Footer() {
             </ul>
           </div>
           <div className="col-span-2 sm:col-span-1">
-            <p className="text-xs font-semibold tracking-[0.18em] text-white/40 uppercase">
+            <p className="text-xs font-semibold tracking-[0.18em] text-white/70 uppercase">
               {t("footer.contact")}
             </p>
             <ul className="mt-4 space-y-3 text-sm">
@@ -157,7 +157,7 @@ export function Footer() {
         </div>
       </div>
       <div className="relative z-10 border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs text-white/70 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <p>{t("footer.rights")}</p>
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-white">
