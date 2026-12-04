@@ -107,14 +107,12 @@ function Home() {
             <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">{t("process.title")}</h2>
             <p className="mt-3 text-sm text-fg-muted">{t("process.sub")}</p>
           </Reveal>
-          <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {PROCESS_STEPS.map((step, i) => (
-              <li key={step.num} delay={i * 50}>
-                <li className="fill-card rounded-2xl border border-border bg-surface p-5">
-                  <p className="font-display text-2xl text-accent">{step.num}</p>
-                  <h3 className="mt-3 font-display text-lg font-semibold">{t(step.titleKey)}</h3>
-                  <p className="mt-2 text-sm text-fg-muted">{t(step.bodyKey)}</p>
-                </li>
+                   <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {PROCESS_STEPS.map((step) => (
+              <li key={step.num} className="fill-card rounded-2xl border border-border bg-surface p-5">
+                <p className="font-display text-2xl text-accent">{step.num}</p>
+                <h3 className="mt-3 font-display text-lg font-semibold">{t(step.titleKey)}</h3>
+                <p className="mt-2 text-sm text-fg-muted">{t(step.bodyKey)}</p>
               </li>
             ))}
           </ol>
