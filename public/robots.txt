@@ -4,4 +4,4 @@ Disallow: /inbox
 Disallow: /login
 Disallow: /api/
 
-Sitemap: /sitemap.xml
+Sitemap: https://www.synapsepk.com/sitemap.xml
