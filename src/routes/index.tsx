@@ -109,7 +109,7 @@ function Home() {
           </Reveal>
           <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {PROCESS_STEPS.map((step, i) => (
-              <Reveal key={step.num} delay={i * 50}>
+              <li key={step.num} delay={i * 50}>
                 <li className="fill-card rounded-2xl border border-border bg-surface p-5">
                   <p className="font-display text-2xl text-accent">{step.num}</p>
                   <h3 className="mt-3 font-display text-lg font-semibold">{t(step.titleKey)}</h3>
