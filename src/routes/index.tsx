@@ -115,7 +115,7 @@ function Home() {
                   <h3 className="mt-3 font-display text-lg font-semibold">{t(step.titleKey)}</h3>
                   <p className="mt-2 text-sm text-fg-muted">{t(step.bodyKey)}</p>
                 </li>
-              </Reveal>
+              </li>
             ))}
           </ol>
         </div>
