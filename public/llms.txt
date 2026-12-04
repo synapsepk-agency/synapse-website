@@ -1,0 +1,18 @@
+# Synapse Marketing Agency
+
+> Digital marketing and web development agency in Quetta, Balochistan. Create. Connect. Grow.
+
+## Pages
+
+- [Home](https://www.synapsepk.com/): Agency overview
+- [Services](https://www.synapsepk.com/services): Meta Ads, web, social, SEO, brand, consultancy, reels
+- [Pricing](https://www.synapsepk.com/pricing): Package rates
+- [Contact](https://www.synapsepk.com/contact): Free consultation
+- [About](https://www.synapsepk.com/about): About Synapse
+- [Team](https://www.synapsepk.com/team): Team
+
+## Contact
+
+- Email: synapseagency.pk@gmail.com
+- WhatsApp: https://wa.me/923303129882
+- Phone: +92 330 3129882
